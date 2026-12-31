@@ -1,0 +1,7 @@
+# Build-Artefakte
+build/EncFile.app/
+build/encfile-test
+build/cryptotest
+
+# System
+.DS_Store
