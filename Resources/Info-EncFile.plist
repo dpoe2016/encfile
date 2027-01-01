@@ -8,6 +8,8 @@
 	<string>EncFile</string>
 	<key>CFBundleExecutable</key>
 	<string>EncFile</string>
+	<key>CFBundleIconFile</key>
+	<string>EncFile</string>
 	<key>CFBundleIdentifier</key>
 	<string>de.dgx.encfile</string>
 	<key>CFBundleInfoDictionaryVersion</key>
